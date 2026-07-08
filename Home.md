@@ -35,6 +35,11 @@ A directory named 'ELPH/' will be created which contains the executable, trainin
 
 A basic user [manual](manual) for ELPH is available [here](manual).
 
+# Contact Information
+
+Please email [mpertea@jhu.edu](mailto:mpertea@jhu.edu) for questions.
+
 ## Acknowledgements
 
 **The project is supported in part by [NSF](https://www.nsf.gov/) Award MCB-0114792, "[Arabidopsis 2010: Pre-mRNA Splicing Signals in Arabidopsis](https://www.life.umd.edu/labs/mount/2010-splicing/)".**
+	
