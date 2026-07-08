@@ -1,5 +1,7 @@
 # ELPH<br>Estimated Locations of Pattern Hits
 
+<img src="elph.gif" data-align="CENTER" width="220" height="80" />
+
 ## Overview
 
 ELPH is a general-purpose Gibbs sampler for finding motifs in a set of DNA or protein sequences. The
