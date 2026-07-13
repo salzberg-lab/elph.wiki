@@ -21,7 +21,6 @@ but should work on any Unix system.
 This software is  
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
-
 To download the complete ELPH system, just [click here](ELPH-1.0.1.tar.gz) .
 
 After downloading, uncompress the distribution file by typing:
@@ -41,5 +40,6 @@ Please email [mpertea@jhu.edu](mailto:mpertea@jhu.edu) for questions.
 
 ## Acknowledgements
 
-**The project is supported in part by [NSF](https://www.nsf.gov/) Award MCB-0114792, "[Arabidopsis 2010: Pre-mRNA Splicing Signals in Arabidopsis](https://www.life.umd.edu/labs/mount/2010-splicing/)".**
+**The project is supported in part by [NSF](https://www.nsf.gov/) Award MCB-0114792, 
+"[Arabidopsis 2010: Pre-mRNA Splicing Signals in Arabidopsis](https://www.life.umd.edu/labs/mount/2010-splicing/)".**
 	
