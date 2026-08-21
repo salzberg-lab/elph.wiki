@@ -21,14 +21,12 @@ but should work on any Unix system.
 This software is  
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
-To download the complete ELPH system, just [click here](ELPH-1.0.1.tar.gz) .
-
-After downloading, uncompress the distribution file by typing:
+To download the complete ELPH system, just run
 ```
-tar -xzf ELPH.tar.gz
+git clone https://github.com/salzberg-lab/elph.git
 ```
 
-A directory named 'ELPH/' will be created which contains the executable, training data sets, and other supporting files.
+A directory named 'elph/' will be created which contains the executable, training data sets, and other supporting files.
 
 ## Documentation
 
