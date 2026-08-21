@@ -28,7 +28,7 @@ cd elph/sources
 make
 ```
 
-A directory named `elph/` will be created which contains the executable, training data sets, and other supporting files.
+A directory named `elph/` will be created which contains the `elph` executable, training data sets, and other supporting files.
 
 ## Documentation
 
